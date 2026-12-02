@@ -1,0 +1,8 @@
+{
+  "name": "video-ai-1cham",
+  "version": "1.0.0",
+  "description": "Kết nối 1 chạm Claude ↔ ChatGPT (Codex CLI) ↔ Muse (muse.ai): chỉ cần đăng nhập trong cửa sổ tự bật lên, không F12, không copy cookie. Claude viết kịch bản, ChatGPT tạo hình, Muse dựng video, Claude tự kiểm tra.",
+  "author": { "name": "video-ai-1cham contributors" },
+  "license": "MIT",
+  "keywords": ["video", "ai-video", "codex", "chatgpt", "muse", "muse.ai", "kich-ban", "9:16", "one-click"]
+}

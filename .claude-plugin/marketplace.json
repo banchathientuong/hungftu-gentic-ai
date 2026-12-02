@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "video-ai-1cham",
+  "description": "Video AI: Claude viết kịch bản, ChatGPT tạo hình, Muse dựng video. Kết nối 1 chạm.",
+  "owner": { "name": "video-ai-1cham contributors" },
+  "plugins": [
+    {
+      "name": "video-ai-1cham",
+      "version": "1.0.0",
+      "source": "./",
+      "description": "Kết nối 1 chạm Claude ↔ ChatGPT (Codex) ↔ Muse (muse.ai) và quy trình làm video AI tự động.",
+      "license": "MIT",
+      "keywords": ["video", "codex", "chatgpt", "muse"]
+    }
+  ]
+}

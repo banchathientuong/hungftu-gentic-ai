@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+video-ai/
+*.mp4
+cookies.txt
+cookies.txt.bak
+tokens.json
+dist/
