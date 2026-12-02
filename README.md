@@ -14,7 +14,7 @@ Plugin Claude Code: **mô tả ý tưởng là có video**. Bản tối ưu từ
 ## Cài đặt (2 lệnh trong Claude Code)
 
 ```
-/plugin marketplace add banchathientuong/claude-chatgpt-muse-1cham
+/plugin marketplace add banchathientuong/hungftu-gentic-ai
 /plugin install video-ai-1cham@video-ai-1cham
 ```
 
